@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Cadastro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Lado esquerdo com imagem -->
+    <div class="left">
+      <div class="overlay"></div>
+    </div>
+    
+    <!-- Lado direito com formulário -->
+    <div class="right">
+      <form class="form">
+        <h1>Cadastro</h1>
+
+        <label for="nome">Nome do Cliente</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+        <label for="Tamanho">Tamanho do Copo/Pote</label>
+        <input type="tamanho" id="tamanho" placeholder="Tamanho do Copo/Pote" required>
+
+        <label for="tipo">Tipo de Embalagem</label>
+        <input type="tipo" id="tipo" placeholder="tipo de Embalagem" required>
+
+        <label for="Pagamento">Forma de Pagamento</label>
+        <input type="Pagamento" id="forma de pagamento" placeholder="tipo de pagamento" required>
+
+        <label for="Sabores">Sabores</label>
+        <select id="Sabores" required>
+          <option value="">Selecione</option>
+          <option value="Chocolate">Chocolate</option>
+          <option value="Baunilha">Baunilha</option>
+          <option value="Napolitano">Napolitano</option>
+          <option value="Flocos">Flocos</option>
+          <option value="Coco">Coco</option>
+          <option value="Pistache">Pistache</option>
+          <option value="Limão">Limão</option>
+          <option value="outro">Outro</option>
+        </select>
+
+        <label>Interesses</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox">Calda de Chocolate </label>
+          <label><input type="checkbox"> Granulado</label>
+          <label><input type="checkbox"> Castanha</label>
+          <label><input type="checkbox"> Leite Condensado</label>
+        </div>
+
+        <label>Receber novidades?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="novidades"> Sim</label>
+          <label><input type="radio" name="novidades"> Não</label>
+        </div>
+
+        <button type="submit">Cadastrar</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
